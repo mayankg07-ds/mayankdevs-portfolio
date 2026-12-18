@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/moneymatters", "destination": "https://REPLACE-WITH-MONEYMATTERS-PROJECT.vercel.app/moneymatters/" },
+    { "source": "/moneymatters/:path*", "destination": "https://REPLACE-WITH-MONEYMATTERS-PROJECT.vercel.app/moneymatters/:path*" }
+  ]
+}
